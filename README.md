@@ -6,7 +6,7 @@
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/a5897858-9260-4794-88e4-c32e6184b876
+View the app: https://snowflakes-and-balloons.tarterware.com
 
 ## Run Locally
 
